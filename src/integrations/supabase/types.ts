@@ -30,6 +30,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           category?: string
           content: string
@@ -69,16 +70,17 @@ export type Database = {
           created_at: string
           embedding: string | null
           id: string
-          metadata: Json
+          metadata: NonNullable<Json>
           role: string
         }
+        ComputedFields: never
         Insert: {
           client_key: string
           content: string
           created_at?: string
           embedding?: string | null
           id?: string
-          metadata?: Json
+          metadata?: NonNullable<Json>
           role: string
         }
         Update: {
@@ -87,7 +89,7 @@ export type Database = {
           created_at?: string
           embedding?: string | null
           id?: string
-          metadata?: Json
+          metadata?: NonNullable<Json>
           role?: string
         }
         Relationships: []
@@ -97,6 +99,7 @@ export type Database = {
           created_at: string
           email: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -114,6 +117,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -136,7 +140,7 @@ export type Database = {
           ended_at: string | null
           id: string
           lead_id: string | null
-          metadata: Json
+          metadata: NonNullable<Json>
           page_url: string | null
           referrer: string | null
           session_id: string
@@ -150,6 +154,7 @@ export type Database = {
           utm_source: string | null
           utm_term: string | null
         }
+        ComputedFields: never
         Insert: {
           agent_id?: string | null
           created_at?: string
@@ -157,7 +162,7 @@ export type Database = {
           ended_at?: string | null
           id?: string
           lead_id?: string | null
-          metadata?: Json
+          metadata?: NonNullable<Json>
           page_url?: string | null
           referrer?: string | null
           session_id: string
@@ -178,7 +183,7 @@ export type Database = {
           ended_at?: string | null
           id?: string
           lead_id?: string | null
-          metadata?: Json
+          metadata?: NonNullable<Json>
           page_url?: string | null
           referrer?: string | null
           session_id?: string
