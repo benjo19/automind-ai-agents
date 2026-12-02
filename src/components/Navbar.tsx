@@ -24,7 +24,7 @@ const industries = [
 
 const mainLinks = [
   { to: "/cijene", label: "Cijene" },
-  { to: "/primjeri", label: "Primjeri" },
+  { to: "/primjeri", label: "Reference" },
   { to: "/faq", label: "FAQ" },
   { to: "/blog", label: "Blog" },
 ];
