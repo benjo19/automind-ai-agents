@@ -1,3 +1,5 @@
+import { useEffect } from "react";
+import ProjectReferences from "@/components/ProjectReferences";
 import PageShell, { PageHero, CtaBlock, RelatedLinks } from "@/components/PageShell";
 
 const cases = [
@@ -39,57 +41,36 @@ const cases = [
   },
 ];
 
-const orderly = {
-  label: "Projekt / interni proizvod",
-  title: "Orderly — nabava u ugostiteljstvu na jednom mjestu",
-  intro:
-    "Orderly je rješenje koje Automind razvija za restorane i ugostiteljske objekte. Primjer je opisan kao projekt, a ne kao rezultat kod klijenta — bez brojki i bez imena naručitelja.",
-  blocks: [
-    {
-      h: "Problem",
-      p: "U restoranu zahtjevi za nabavu stižu od više ljudi i kroz više kanala: poruka šefu kuhinje, bilješka na papiru, usmena napomena. Do trenutka naručivanja podaci su rasuti, a jedan dobavljač dobije nekoliko odvojenih poziva.",
-    },
-    {
-      h: "Rješenje",
-      p: "Orderly prikuplja sve interne zahtjeve kroz jedan obrazac, spaja ih u jedinstveni popis i grupira stavke po dobavljaču. Osoba koja naručuje dobiva pripremljen pregled po dobavljaču umjesto skupa nepovezanih poruka.",
-    },
-    {
-      h: "Kako radi",
-      p: "Zahtjev se unosi u nekoliko sekundi, sustav ga svrstava prema artiklu i pripadajućem dobavljaču, a pred narudžbu se generira popis po dobavljaču. Popis se može pregledati i korigirati prije slanja.",
-    },
-    {
-      h: "Zašto je primjer relevantan",
-      p: "Isti obrazac — razbacani zahtjevi, grupiranje i jedan pregled prije akcije — ponavlja se u mnogim malim tvrtkama, od servisa do trgovina. Orderly pokazuje kako izgleda kad se taj korak posloži do kraja.",
-    },
-  ],
-};
-
 const PrimjeriKoristenja = () => {
+  useEffect(() => { window.scrollTo(0, 0); }, []);
   const schema = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "Primjeri korištenja — Automind",
+    name: "Reference i projekti - AutoMind AI",
     url: "https://myautomind.com/primjeri",
     description:
-      "Scenariji primjene AI recepcionara i automatizacije po djelatnostima te projektni primjer Orderly za nabavu u ugostiteljstvu.",
+      "Odabrani projekti AutoMinda: Ski Rental, Orderly, Corte di Fuma i FRKA te scenariji primjene AI automatizacije.",
     isPartOf: { "@type": "WebSite", name: "Automind", url: "https://myautomind.com" },
   };
 
   return (
     <PageShell
       path="/primjeri"
-      title="Primjeri korištenja — Automind | AI recepcionar u praksi"
-      description="Scenariji primjene AI recepcionara u salonima, ordinacijama, servisima i praonicama te projektni primjer Orderly za nabavu u ugostiteljstvu."
+      title="Reference i primjeri projekata - AutoMind AI"
+      description="Reference AutoMinda: aplikacije za najam, nabavu, rezervacije i oglasnike te primjeri AI automatizacije poslovanja."
       schema={schema}
     >
       <PageHero
-        eyebrow="Primjeri korištenja"
-        title="Kako AI recepcionar radi u praksi."
-        subtitle="Tipični scenariji po djelatnostima i jedan projektni primjer — što sustav preuzima i gdje počinje ljudski dio posla."
+        eyebrow="Reference i projekti"
+        title="Od poslovnog problema do digitalnog rješenja."
+        subtitle="Odabrani projekti koje razvijamo i ilustrativni scenariji kako automatizacija može pomoći vašem poslovanju."
       />
 
+      <ProjectReferences detailed />
+
       <section className="container px-4 max-w-5xl mx-auto py-8">
-        <h2 className="text-2xl font-bold tracking-tight mb-6">Scenariji po djelatnostima</h2>
+        <h2 className="text-2xl font-bold tracking-tight mb-6">Mogući scenariji po djelatnostima</h2>
+        <p className="text-sm text-muted-foreground mb-6">Ilustrativni primjeri primjene, ne izjave klijenata ili izmjereni rezultati.</p>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {cases.map((c, i) => (
             <article key={i} className="p-7 rounded-2xl border border-foreground/10 bg-white/60 hover:border-accent/40 transition-colors">
@@ -100,22 +81,6 @@ const PrimjeriKoristenja = () => {
             </article>
           ))}
         </div>
-      </section>
-
-      <section className="container px-4 max-w-4xl mx-auto py-10">
-        <article className="p-8 md:p-10 rounded-3xl border border-foreground/10 bg-gradient-to-br from-accent/5 to-transparent">
-          <div className="text-xs uppercase tracking-wider text-accent font-semibold mb-2">{orderly.label}</div>
-          <h2 className="text-2xl md:text-3xl font-bold tracking-tight mb-3">{orderly.title}</h2>
-          <p className="text-muted-foreground leading-relaxed mb-8">{orderly.intro}</p>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {orderly.blocks.map((b) => (
-              <div key={b.h}>
-                <h3 className="font-semibold tracking-tight mb-2">{b.h}</h3>
-                <p className="text-sm text-muted-foreground leading-relaxed">{b.p}</p>
-              </div>
-            ))}
-          </div>
-        </article>
       </section>
 
       <RelatedLinks

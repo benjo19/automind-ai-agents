@@ -9,6 +9,7 @@ import TargetIndustries from "@/components/TargetIndustries";
 import OrderlySection from "@/components/OrderlySection";
 import DemoForm from "@/components/DemoForm";
 import ClientLogos from "@/components/ClientLogos";
+import ProjectReferences from "@/components/ProjectReferences";
 import { useLanguage } from "@/lib/i18n";
 
 
@@ -49,6 +50,7 @@ const Home = () => {
     <div id="proizvodi" className="scroll-mt-20">
       <OrderlySection />
     </div>
+    <ProjectReferences />
     <HowItWorks />
     <TargetIndustries />
     <DemoForm />
