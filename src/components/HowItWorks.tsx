@@ -26,42 +26,20 @@ const HowItWorks = () => {
 
         <div className="max-w-5xl mx-auto">
           <div className="relative grid grid-cols-1 md:grid-cols-3 gap-8">
-            {/* Animated connector line (desktop only) */}
-            <div className="hidden md:block absolute top-[4.5rem] left-[18%] right-[18%] h-px pointer-events-none">
-              <div
-                className="absolute inset-0 opacity-40"
-                style={{
-                  backgroundImage:
-                    "linear-gradient(to right, hsl(var(--accent-cyan)), hsl(var(--accent-pink)), hsl(var(--accent-emerald)))",
-                  maskImage:
-                    "repeating-linear-gradient(to right, black 0 8px, transparent 8px 16px)",
-                  WebkitMaskImage:
-                    "repeating-linear-gradient(to right, black 0 8px, transparent 8px 16px)",
-                }}
-              />
-              <div className="absolute top-1/2 left-0 w-4 h-4 -translate-y-1/2 animate-arrow-slide text-accent-pink">
-                <svg viewBox="0 0 16 16" fill="currentColor" className="w-full h-full drop-shadow-[0_0_6px_hsl(var(--accent-pink)/0.7)]">
-                  <path d="M3 2l10 6-10 6V2z" />
-                </svg>
-              </div>
-            </div>
-
             {steps.map((step, index) => {
               const Icon = step.icon;
               const [title, description] = t.howItWorks.steps[index];
               return (
                 <ScrollReveal key={index} delay={index * 150}>
-                  <div className="relative text-center">
-                    <div className={`text-8xl font-bold ${step.numColor} absolute top-0 left-1/2 -translate-x-1/2 -translate-y-4 select-none`}>
-                      {step.step}
-                    </div>
-                    <div className="relative z-10 mb-6 flex justify-center">
+                  <div className="relative flex flex-col items-center text-center rounded-2xl border border-border bg-card p-5 md:p-6 h-full">
+                    <span className="text-xs font-semibold text-primary mb-3">{step.step}</span>
+                    <div className="relative z-10 mb-4 flex justify-center">
                       <div className="glass-card p-6 rounded-2xl inline-block">
                         <Icon className={`h-12 w-12 ${step.color} ${step.glow}`} />
                       </div>
                     </div>
-                    <h3 className="text-2xl font-semibold mb-3">{title}</h3>
-                    <p className="text-muted-foreground leading-relaxed">{description}</p>
+                    <h3 className="text-xl font-semibold mb-2">{title}</h3>
+                    <p className="text-sm text-muted-foreground leading-relaxed">{description}</p>
                   </div>
                 </ScrollReveal>
               );
