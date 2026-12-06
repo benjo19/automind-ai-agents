@@ -1,3 +1,4 @@
+import { useLanguage } from "@/lib/i18n";
 import varaderoLogo from "@/assets/varadero-bar-logo.jpg";
 
 type Client = {
@@ -44,10 +45,8 @@ const CLIENTS: Client[] = [
   },
 ];
 
-const LOOP = [...CLIENTS, ...CLIENTS];
-
 const LogoTile = ({ client }: { client: Client }) => (
-  <span className="group relative flex h-20 w-36 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-border bg-card p-3 transition-colors hover:border-accent md:h-24 md:w-40">
+  <span className="group relative flex h-16 w-full min-w-0 items-center justify-center overflow-hidden rounded-lg border border-border bg-card p-3 transition-colors hover:border-accent md:h-20">
     {client.image ? (
       <img
         src={client.image}
@@ -73,39 +72,25 @@ const LogoTile = ({ client }: { client: Client }) => (
 );
 
 const ClientLogos = () => {
+  const { language } = useLanguage();
+  const en = language === "en";
   return (
     <section
-      aria-label="Naši korisnici"
+      aria-label={en ? "Our clients" : "Naši korisnici"}
       className="overflow-hidden border-b border-border/40 py-12 md:py-16"
     >
       <div className="container px-4 mb-8 text-center">
         <h2 className="font-semibold text-xl md:text-2xl tracking-tight text-foreground">
-          Naši korisnici
+          {en ? "Our clients" : "Naši korisnici"}
         </h2>
         <p className="mt-1 text-sm md:text-base text-muted-foreground">
-          Tvrtke koje već koriste naša rješenja
+          {en ? "Businesses using our solutions" : "Tvrtke koje već koriste naša rješenja"}
         </p>
       </div>
 
-      <div
-        className="relative w-full overflow-hidden"
-        style={{
-          maskImage:
-            "linear-gradient(to right, transparent, black 10%, black 90%, transparent)",
-          WebkitMaskImage:
-            "linear-gradient(to right, transparent, black 10%, black 90%, transparent)",
-        }}
-      >
-        <div className="flex w-max animate-marquee-slow items-center gap-4 md:gap-5">
-          {LOOP.map((client, index) => (
-            <span
-              key={`${client.name}-${index}`}
-              aria-hidden={index >= CLIENTS.length}
-              className="flex"
-            >
-              <LogoTile client={client} />
-            </span>
-          ))}
+      <div className="container px-4">
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
+          {CLIENTS.map(client => <LogoTile key={client.name} client={client} />)}
         </div>
       </div>
     </section>
