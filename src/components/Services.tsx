@@ -72,8 +72,8 @@ const Services = () => {
                   ))}
                 </ul>
                 <Button variant="link" asChild className="mt-auto pt-5 px-0 justify-start h-auto whitespace-normal">
-                  <Link to={["/ai-recepcionar", "/ai-automatizacija-poslovanja", "/ai-agenti-hrvatska"][index]}>
-                    {t.solutions.learnMore} <span aria-hidden="true">→</span>
+                  <Link to={["/ai-recepcionar", "/ai-automatizacija-poslovanja", "/#demo"][index]}>
+                    {index === 2 ? t.nav.cta : t.solutions.learnMore} <span aria-hidden="true">→</span>
                   </Link>
                 </Button>
               </div>
