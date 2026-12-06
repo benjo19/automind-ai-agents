@@ -49,7 +49,7 @@ const PrimjeriKoristenja = () => {
     name: "Reference i projekti - AutoMind AI",
     url: "https://myautomind.com/primjeri",
     description:
-      "Odabrani projekti AutoMinda: Ski Rental, Orderly, Corte di Fuma i FRKA te scenariji primjene AI automatizacije.",
+      "Odabrani projekti AutoMinda: Ski Rental, Orderly, Corte di Fuma, FRKA, Oprema praonica rublja i Laser by Anita.",
     isPartOf: { "@type": "WebSite", name: "Automind", url: "https://myautomind.com" },
   };
 
@@ -57,19 +57,20 @@ const PrimjeriKoristenja = () => {
     <PageShell
       path="/primjeri"
       title="Reference i primjeri projekata - AutoMind AI"
-      description="Reference AutoMinda: aplikacije za najam, nabavu, rezervacije i oglasnike te primjeri AI automatizacije poslovanja."
+      description="Reference AutoMinda: aplikacije za najam, nabavu, rezervacije, oglasnike i B2B webshopove."
       schema={schema}
     >
       <PageHero
         eyebrow="Reference i projekti"
-        title="Od poslovnog problema do digitalnog rješenja."
-        subtitle="Odabrani projekti koje razvijamo i ilustrativni scenariji kako automatizacija može pomoći vašem poslovanju."
+        title="Reference i projekti"
+        subtitle="Šest projekata iz različitih djelatnosti. Pogledajte što smo izradili i kako rješavamo poslovne probleme."
       />
 
       <ProjectReferences detailed />
 
       <section className="container px-4 max-w-5xl mx-auto py-8">
-        <h2 className="text-2xl font-bold tracking-tight mb-6">Mogući scenariji po djelatnostima</h2>
+        <details className="rounded-2xl border border-border bg-card p-5 md:p-7">
+        <summary className="cursor-pointer text-xl font-bold tracking-tight mb-4">Mogući scenariji po djelatnostima</summary>
         <p className="text-sm text-muted-foreground mb-6">Ilustrativni primjeri primjene, ne izjave klijenata ili izmjereni rezultati.</p>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {cases.map((c, i) => (
@@ -81,6 +82,7 @@ const PrimjeriKoristenja = () => {
             </article>
           ))}
         </div>
+        </details>
       </section>
 
       <RelatedLinks
