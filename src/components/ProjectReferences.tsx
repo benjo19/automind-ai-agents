@@ -1,4 +1,4 @@
-import { ArrowRight, Barcode, CalendarDays, Check, ClipboardList, LayoutGrid, WashingMachine } from "lucide-react";
+import { ArrowRight, Barcode, CalendarDays, Check, ClipboardList, LayoutGrid, Sparkles, WashingMachine } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useLanguage } from "@/lib/i18n";
 import { Button } from "@/components/ui/button";
@@ -29,6 +29,12 @@ const projects = [
     url: "https://opremapraonicerublja.com/hr/",
     hr: { sector: "B2B prodaja profesionalne opreme", status: "Redizajn webshopa", summary: "Modernizacija postojećeg webshopa i kataloga profesionalne opreme za praonice rublja.", problem: "Kupcima je potreban pregledan katalog s jasnim kategorijama i pouzdanim informacijama o strojevima.", solution: "Unaprijedili smo prikaz proizvoda, organizaciju kategorija i sadržaj kataloga na postojećoj PrestaShop platformi.", features: ["Redizajn i optimizacija prikaza proizvoda", "Uređivanje kategorija i tehničkih opisa", "Upravljanje katalogom putem PrestaShop API-ja"] },
     en: { sector: "B2B professional equipment sales", status: "Webshop redesign", summary: "Modernisation of an existing webshop and catalogue for professional laundry equipment.", problem: "Buyers need a clear catalogue with well-organised categories and reliable machine information.", solution: "We improved product presentation, category organisation and catalogue content on the existing PrestaShop platform.", features: ["Product presentation redesign and optimisation", "Category and technical description updates", "Catalogue management via the PrestaShop API"] },
+  },
+  {
+    id: "laser-by-anita", name: "Laser by Anita", icon: Sparkles,
+    url: "https://ladiesbeautylaser.com/",
+    hr: { sector: "Beauty i wellness", status: "Web i rezervacije", summary: "Elegantna web stranica za lasersku depilaciju s online rezervacijama i internim sustavom upravljanja terminima.", problem: "Ručna komunikacija oko termina otežava pregled raspoloživosti i organizaciju rezervacija.", solution: "Izradili smo web s prezentacijom tretmana i cjenika, odabirom slobodnog termina te kalendarom i odobravanjem rezervacija za salon.", features: ["Mobilno prilagođen web i prezentacija tretmana", "Online rezervacije s prikazom slobodnih i zauzetih termina", "Kalendar salona i e-mail potvrde rezervacija"] },
+    en: { sector: "Beauty & wellness", status: "Website & booking", summary: "An elegant laser hair removal website with online booking and internal appointment management.", problem: "Manual appointment communication makes availability and booking organisation difficult.", solution: "We built a website presenting treatments and pricing, with available appointment selection, a studio calendar and booking approval.", features: ["Mobile-friendly website and treatment presentation", "Online booking with available and occupied time slots", "Studio calendar and booking email confirmations"] },
   },
 ] as const;
 
@@ -76,7 +82,7 @@ export default function ProjectReferences({ detailed = false }: { detailed?: boo
                     </li>
                   ))}
                 </ul>
-                {"url" in content && <a href={content.url} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex w-fit items-center gap-2 text-sm font-semibold text-accent underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">{en ? "Visit webshop" : "Posjeti webshop"}<ArrowRight className="h-4 w-4" aria-hidden="true" /></a>}
+                {"url" in content && <a href={content.url} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex w-fit items-center gap-2 text-sm font-semibold text-accent underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">{id === "oprema-praonica-rublja" ? (en ? "Visit webshop" : "Posjeti webshop") : (en ? "Visit website" : "Posjeti web stranicu")}<ArrowRight className="h-4 w-4" aria-hidden="true" /></a>}
               </article>
             );
           })}
