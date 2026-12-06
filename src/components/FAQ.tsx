@@ -8,11 +8,11 @@ import { Link } from "react-router-dom";
 import ScrollReveal from "@/components/ScrollReveal";
 import { useLanguage } from "@/lib/i18n";
 
-export const homepageFaqIndices = [0, 1, 11, 13, 16, 19] as const;
+export const homepageFaqIndices = { hr: [0, 1, 11, 13, 16, 19], en: [0, 1, 2, 4, 5, 6] } as const;
 
 const FAQ = ({ compact = false }: { compact?: boolean }) => {
   const { t, language } = useLanguage();
-  const items = compact ? homepageFaqIndices.map((index) => t.faq.items[index]) : t.faq.items;
+  const items = compact ? homepageFaqIndices[language].map((index) => t.faq.items[index]) : t.faq.items;
   return (
     <section id="faq" className="py-20 md:py-32 relative glow-bg scroll-mt-20">
       <div className="container px-4 relative z-10">
