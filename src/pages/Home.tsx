@@ -21,7 +21,7 @@ const Home = () => {
     "@type": "FAQPage",
     "@id": "https://myautomind.com/#faq",
     isPartOf: { "@id": "https://myautomind.com/#webpage" },
-    mainEntity: homepageFaqIndices.map((index) => t.faq.items[index]).map(([question, answer]) => ({
+    mainEntity: homepageFaqIndices[language].map((index) => t.faq.items[index]).map(([question, answer]) => ({
       "@type": "Question",
       name: question,
       acceptedAnswer: { "@type": "Answer", text: answer },
