@@ -47,13 +47,13 @@ export default function ProjectReferences({ detailed = false }: { detailed?: boo
         <div className="mb-7 max-w-3xl">
           <div className="text-xs font-semibold uppercase tracking-wider text-accent mb-3">{en ? "Selected work" : "Odabrani projekti"}</div>
           <h2 id="reference-heading" className="font-heading text-3xl md:text-4xl font-bold tracking-tight mb-3">
-            {en ? "Real business problems. Custom solutions." : "Stvarni poslovni problemi. Rješenja po mjeri."}
+            {en ? "Our projects" : "Naši projekti"}
           </h2>
           <p className="text-muted-foreground text-base md:text-lg">
-            {en ? "A selection of our own products and applications we are developing for real business workflows." : "Pogledajte kako razvijamo vlastite proizvode i aplikacije prilagođene stvarnim poslovnim procesima."}
+            {en ? "See how we solve real business challenges across industries." : "Pogledajte kako rješavamo stvarne poslovne izazove u različitim djelatnostima."}
           </p>
         </div>
-        <div className="grid gap-4 md:grid-cols-2 md:gap-6">
+        <div className={`grid gap-4 md:grid-cols-2 ${detailed ? "md:gap-6" : "lg:grid-cols-3"}`}>
           {projects.map(({ id, name, icon: Icon, ...content }) => {
             const item = en ? content.en : content.hr;
             return (
@@ -75,14 +75,14 @@ export default function ProjectReferences({ detailed = false }: { detailed?: boo
                     <div><h4 className="text-sm font-semibold">{en ? "Solution" : "Rješenje"}</h4><p className="mt-1 text-sm leading-relaxed text-muted-foreground">{item.solution}</p></div>
                   </div>
                 )}
-                <ul className="space-y-2 border-t border-border pt-4 mb-4">
+                {detailed && <ul className="space-y-2 border-t border-border pt-4 mb-4">
                   {item.features.map(feature => (
                     <li key={feature} className="flex items-start gap-2 text-sm leading-relaxed">
                       <Check className="mt-0.5 h-4 w-4 shrink-0 text-accent" aria-hidden="true" />{feature}
                     </li>
                   ))}
-                </ul>
-                {"url" in content && <a href={content.url} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex w-fit items-center gap-2 text-sm font-semibold text-accent underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">{id === "oprema-praonica-rublja" ? (en ? "Visit webshop" : "Posjeti webshop") : (en ? "Visit website" : "Posjeti web stranicu")}<ArrowRight className="h-4 w-4" aria-hidden="true" /></a>}
+                </ul>}
+                {"url" in content && <a href={content.url} target="_blank" rel="noopener noreferrer" className="mt-auto inline-flex min-h-11 w-fit items-center gap-2 text-sm font-semibold text-primary underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">{id === "oprema-praonica-rublja" ? (en ? "Visit webshop" : "Posjeti webshop") : (en ? "Visit website" : "Posjeti web stranicu")}<ArrowRight className="h-4 w-4" aria-hidden="true" /></a>}
               </article>
             );
           })}
