@@ -2,11 +2,11 @@ import { Helmet } from "react-helmet-async";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import HowItWorks from "@/components/HowItWorks";
-import FAQ from "@/components/FAQ";
+import FAQ, { homepageFaqIndices } from "@/components/FAQ";
 import Footer from "@/components/Footer";
 import Services from "@/components/Services";
-import TargetIndustries from "@/components/TargetIndustries";
-import OrderlySection from "@/components/OrderlySection";
+import { Link } from "react-router-dom";
+import { ArrowRight, ClipboardList, PhoneCall } from "lucide-react";
 import DemoForm from "@/components/DemoForm";
 import ClientLogos from "@/components/ClientLogos";
 import ProjectReferences from "@/components/ProjectReferences";
@@ -14,13 +14,14 @@ import { useLanguage } from "@/lib/i18n";
 
 
 const Home = () => {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
+  const en = language === "en";
   const faqPageSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "@id": "https://myautomind.com/#faq",
     isPartOf: { "@id": "https://myautomind.com/#webpage" },
-    mainEntity: t.faq.items.map(([question, answer]) => ({
+    mainEntity: homepageFaqIndices.map((index) => t.faq.items[index]).map(([question, answer]) => ({
       "@type": "Question",
       name: question,
       acceptedAnswer: { "@type": "Answer", text: answer },
@@ -45,16 +46,33 @@ const Home = () => {
     <Navbar />
     <main className="home-refresh">
     <Hero />
-    <ClientLogos />
     <Services />
-    <div id="proizvodi" className="scroll-mt-20">
-      <OrderlySection />
-    </div>
     <ProjectReferences />
+    <ClientLogos />
+    <section id="proizvodi" aria-labelledby="products-heading" className="scroll-mt-24 border-y border-border bg-secondary/50">
+      <div className="container mx-auto px-4">
+        <h2 id="products-heading" className="font-heading text-3xl md:text-4xl font-bold mb-2">{en ? "Our products" : "Naši proizvodi"}</h2>
+        <p className="text-muted-foreground mb-6">{en ? "Ready-to-use solutions for everyday business." : "Gotova rješenja za svakodnevne poslovne procese."}</p>
+        <div className="grid gap-4 md:grid-cols-2">
+          <article id="orderly" className="scroll-mt-24 min-w-0 rounded-2xl border border-border bg-card p-5 flex flex-col gap-3">
+            <div className="flex items-center gap-3"><ClipboardList className="h-6 w-6 text-primary shrink-0" aria-hidden="true" /><h3 className="font-heading text-xl font-bold">Orderly</h3></div>
+            <p className="text-sm text-muted-foreground">{en ? "Procurement, supplier orders, HACCP and quality control for hospitality." : "Nabava, narudžbenice, HACCP i kontrola kvalitete za ugostiteljstvo."}</p>
+            <div className="flex flex-wrap gap-x-5 gap-y-2 mt-auto">
+              <Link to="/orderly" className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-primary hover:underline">{en ? "Discover Orderly" : "Otkrij Orderly"}<ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
+              <a href="https://automindorderly.com/auth" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-sm text-muted-foreground hover:underline">{en ? "Sign in or register" : "Prijava ili registracija"}</a>
+            </div>
+          </article>
+          <article className="min-w-0 rounded-2xl border border-border bg-card p-5 flex flex-col gap-3">
+            <div className="flex items-center gap-3"><PhoneCall className="h-6 w-6 text-primary shrink-0" aria-hidden="true" /><h3 className="font-heading text-xl font-bold">AI Voice Agent</h3></div>
+            <p className="text-sm text-muted-foreground">{en ? "A phone assistant for calls, enquiries and appointment booking." : "Telefonski asistent za pozive, upite i rezervacije termina."}</p>
+            <Link to="/proizvodi/orderflow" className="mt-auto inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-primary hover:underline">{en ? "Explore AI Voice Agent" : "Otkrij AI Voice Agent"}<ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
+          </article>
+        </div>
+      </div>
+    </section>
     <HowItWorks />
-    <TargetIndustries />
+    <FAQ compact />
     <DemoForm />
-    <FAQ />
     </main>
     <Footer />
   </>
