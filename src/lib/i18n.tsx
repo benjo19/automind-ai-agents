@@ -28,10 +28,10 @@ export const translations = {
     hero: {
       badges: ["Automatizacije i integracije", "AI recepcionar i komunikacija", "Aplikacije po mjeri", "Bez nepotrebne složenosti"],
       tagline: "AUTOMATIZACIJE • AI • APLIKACIJE PO MJERI",
-      title: "Vaš posao ne treba još jedan alat. Treba sustav koji radi za vas.",
-      description: "Automatiziramo upite, rezervacije, prodaju, narudžbe i administraciju. Kada gotovi alati nisu dovoljni, izrađujemo aplikacije prema vašem procesu.",
+      title: "Automatiziramo poslovanje. Izrađujemo aplikacije po mjeri.",
+      description: "Manje ručnog posla, više vremena za klijente. Povezujemo upite, rezervacije, prodaju i administraciju u sustav koji odgovara vašem poslovanju.",
       primaryCta: "Besplatna procjena procesa",
-      secondaryCta: "Kako radimo",
+      secondaryCta: "Pogledaj usluge",
       proof: "Od jedne automatizacije do kompletne interne aplikacije — prema stvarnom procesu vašeg poslovanja.",
     },
     concreteActions: {
@@ -253,7 +253,7 @@ export const translations = {
         { label: "Reviews", id: "testimonials" },
         { label: "FAQ", id: "faq" },
       ],
-      cta: "Request a demo",
+      cta: "Free process assessment",
       openMenu: "Open menu",
       logoLabel: "Automind - back to top",
       languageLabel: "Change language",
@@ -266,11 +266,11 @@ export const translations = {
     },
     hero: {
       badges: ["Activation in 7 days", "Croatian language and voice", "GDPR-ready", "No technical knowledge needed"],
-      tagline: "Automate. Optimize. Grow.",
-      title: "AI that answers, calls and sends offers for you.",
-      description: "AutoMind captures inquiries from your website, email, WhatsApp and calls, answers clients, schedules appointments and sends offers — 24/7.",
-      primaryCta: "Request a free AI analysis",
-      secondaryCta: "See how it works",
+      tagline: "AUTOMATION • AI • CUSTOM APPLICATIONS",
+      title: "Business automation. Custom applications.",
+      description: "Less manual work, more time for customers. Connect enquiries, bookings, sales and administration in a system built around your business.",
+      primaryCta: "Free process assessment",
+      secondaryCta: "Explore services",
       proof: "Built for trades, services, salons, tourism and local businesses in Croatia.",
     },
     concreteActions: {
@@ -340,7 +340,7 @@ export const translations = {
       cards: [
         { title: "AI Agents", description: "Chat and voice agents that talk to your clients in Croatian — whenever you need them.", features: ["Chat on your website and messages", "Voice agent for calls", "Human handoff"] },
         { title: "Sales automation", description: "Offers, follow-ups and client records — automated, without getting lost in admin work.", features: ["Offers in your style", "Timely follow-up", "Client overview in one place"] },
-        { title: "Scheduling and records", description: "Appointments, conversation summaries, and leads in one place — connected to the tools you already use.", features: ["Automated scheduling", "Call and inquiry summaries", "CRM and calendar integrations"] },
+        { title: "Automation and custom applications", description: "Connected tools and internal applications tailored to your business.", features: ["Tool and data integrations", "Custom business applications", "Dashboards and reports"] },
       ],
     },
     solutions: {
