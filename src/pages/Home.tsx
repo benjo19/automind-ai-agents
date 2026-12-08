@@ -72,6 +72,7 @@ const Home = () => {
     </section>
     <HowItWorks />
     <FAQ compact />
+    <div className="container mx-auto px-4 py-4 text-center"><a className="text-sm font-semibold text-primary hover:underline" href="/ai-vodic.html">{en ? "Practical AI automation guide (Croatian)" : "Praktični vodič za AI automatizaciju poslovanja"}</a></div>
     <DemoForm />
     </main>
     <Footer />
