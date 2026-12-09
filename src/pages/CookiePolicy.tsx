@@ -3,6 +3,8 @@ import { Link } from "react-router-dom";
 import { ArrowLeft } from "lucide-react";
 import fullLogo from "@/assets/automindai-full-logo.jpg.asset.json";
 
+import { OPEN_COOKIE_PREFERENCES } from "@/lib/google-analytics";
+
 const CookiePolicy = () => {
   return (
     <>
@@ -37,12 +39,13 @@ const CookiePolicy = () => {
             <p>Omogućuju napredne funkcionalnosti i personalizaciju, poput pamćenja vaših postavki i preferencija.</p>
 
             <h3 className="text-lg font-medium text-foreground mt-6">Analitički kolačići</h3>
-            <p>Pomažu nam razumjeti kako posjetitelji koriste web stranicu prikupljajući anonimne statističke podatke. Koristimo ih za poboljšanje sadržaja i funkcionalnosti.</p>
+            <p>Google Analytics koristimo za mjerenje posjeta i poboljšanje stranice. Uključuje se tek kada odaberete analitiku i može postaviti kolačiće za razlikovanje posjeta.</p>
 
             <h3 className="text-lg font-medium text-foreground mt-6">Marketinški kolačići</h3>
             <p>Koriste se za praćenje posjetitelja na web stranicama s ciljem prikazivanja relevantnih oglasa. Postavljaju se samo uz vašu izričitu suglasnost.</p>
 
             <h2 className="text-xl font-semibold text-foreground mt-8">3. Upravljanje kolačićima</h2>
+            <button type="button" className="rounded border border-border px-3 py-2 text-foreground" onClick={() => window.dispatchEvent(new Event(OPEN_COOKIE_PREFERENCES))}>Postavke kolačića</button>
             <p>Možete upravljati kolačićima putem postavki preglednika. Većina preglednika omogućuje blokiranje ili brisanje kolačića. Imajte na umu da blokiranje kolačića može utjecati na funkcionalnost web stranice.</p>
             <ul className="list-disc pl-6 space-y-1">
               <li><strong className="text-foreground">Chrome:</strong> Postavke → Privatnost i sigurnost → Kolačići</li>
