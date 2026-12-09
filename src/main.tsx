@@ -12,7 +12,10 @@ import App from "./App.tsx";
 import "./index.css";
 import { initMetaPixel } from "./lib/meta";
 
+import { initGoogleAnalytics } from "./lib/google-analytics";
+
 initMetaPixel();
+initGoogleAnalytics();
 
 createRoot(document.getElementById("root")!).render(
   <HelmetProvider>
