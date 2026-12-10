@@ -46,9 +46,6 @@ const Home = () => {
     <Navbar />
     <main className="home-refresh">
     <Hero />
-    <Services />
-    <ProjectReferences />
-    <ClientLogos />
     <section id="proizvodi" aria-labelledby="products-heading" className="scroll-mt-24 border-y border-border bg-secondary/50">
       <div className="container mx-auto px-4">
         <h2 id="products-heading" className="font-heading text-3xl md:text-4xl font-bold mb-2">{en ? "Our products" : "Naši proizvodi"}</h2>
@@ -75,6 +72,9 @@ const Home = () => {
         </div>
       </div>
     </section>
+    <Services />
+    <ProjectReferences />
+    <ClientLogos />
     <HowItWorks />
     <FAQ compact />
     <div className="container mx-auto px-4 py-4 text-center"><a className="text-sm font-semibold text-primary hover:underline" href="/ai-vodic.html">{en ? "Practical AI automation guide (Croatian)" : "Praktični vodič za AI automatizaciju poslovanja"}</a></div>
