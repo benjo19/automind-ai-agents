@@ -34,7 +34,7 @@ const Home = () => {
       <title>AI automatizacija poslovanja i aplikacije | AutoMind</title>
       <meta
         name="description"
-        content="Automatizirajte upite, termine, ponude i narudžbe. AutoMind izrađuje AI recepcionare i poslovne aplikacije po mjeri za tvrtke u Hrvatskoj."
+        content="Propustite manje upita i trošite manje vremena na prepisivanje. AI recepcionar, automatizacija ponuda i aplikacije po mjeri. Zatražite besplatnu procjenu."
       />
       <link rel="canonical" href="https://myautomind.com/" />
       <meta property="og:url" content="https://myautomind.com/" />
