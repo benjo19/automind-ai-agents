@@ -31,10 +31,10 @@ const Home = () => {
   return (
   <>
     <Helmet>
-      <title>AutoMind AI — automatizacije i aplikacije po mjeri</title>
+      <title>AI automatizacija poslovanja i aplikacije | AutoMind</title>
       <meta
         name="description"
-        content="AutoMind AI automatizira upite, rezervacije, prodaju, narudžbe i administraciju te izrađuje aplikacije po mjeri vašeg poslovnog procesa."
+        content="Automatizirajte upite, termine, ponude i narudžbe. AutoMind izrađuje AI recepcionare i poslovne aplikacije po mjeri za tvrtke u Hrvatskoj."
       />
       <link rel="canonical" href="https://myautomind.com/" />
       <meta property="og:url" content="https://myautomind.com/" />
