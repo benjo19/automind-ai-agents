@@ -6,4 +6,5 @@
 # First Google Ads campaign (Orderly, Croatia)
 - [x] Brief: offer, markets, provisional budget saved.
 - [x] Research, campaign type (Performance Max), creative kickoff (mix of real screens + scenes; some images with one Croatian line).
-- [ ] Pick a preview direction (waiting on user) → full image set → copy → tracking → readiness → paused creation (budget approval pending).
+- [x] Direction A (user skipped the choice) and seven text-free pictures made.
+- [ ] User approves pictures and the exact lines for worded pictures → 3 worded pictures → copy → tracking → readiness → paused creation (budget approval pending).
