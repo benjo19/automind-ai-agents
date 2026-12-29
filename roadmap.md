@@ -9,4 +9,5 @@
 - [x] Direction A (user skipped the choice) and seven text-free pictures made.
 - [x] User approved the seven pictures and the lines: Nabava pod kontrolom / Sve lokacije na jednom mjestu / Bez narudžbi po porukama / HACCP vođenje (HACCP confirmed live by user 2026-12-29).
 - [x] Four worded pictures made; /orderly HACCP note updated (HACCP vođenje available; not published).
-- [ ] Ad copy (separate approval) → tracking → readiness → paused creation (budget approval pending).
+- [x] Worded pictures approved by user; ad copy drafted (in brief).
+- [ ] Waiting on user: copy approval → then tracking → readiness → paused creation (budget approval pending).
