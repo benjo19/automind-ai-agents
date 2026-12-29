@@ -7,4 +7,6 @@
 - [x] Brief: offer, markets, provisional budget saved.
 - [x] Research, campaign type (Performance Max), creative kickoff (mix of real screens + scenes; some images with one Croatian line).
 - [x] Direction A (user skipped the choice) and seven text-free pictures made.
-- [ ] User approves pictures and the exact lines for worded pictures → 3 worded pictures → copy → tracking → readiness → paused creation (budget approval pending).
+- [x] User approved the seven pictures and the lines: Nabava pod kontrolom / Sve lokacije na jednom mjestu / Bez narudžbi po porukama / HACCP vođenje (HACCP confirmed live by user 2026-12-29).
+- [x] Four worded pictures made; /orderly HACCP note updated (HACCP vođenje available; not published).
+- [ ] Ad copy (separate approval) → tracking → readiness → paused creation (budget approval pending).
