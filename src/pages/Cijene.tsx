@@ -56,18 +56,18 @@ const Cijene = () => {
     "@type": "ProfessionalService",
     name: "Automind",
     url: "https://myautomind.com",
-    description: "Mjesečni paketi AI agenata s uključenim minutama razgovora.",
+    description: "Mjesečni paketi AI agenata i poslovne automatizacije s uključenim minutama razgovora.",
   };
   return (
     <PageShell
       path="/cijene"
-      title="Cijene — Automind | AI agent paketi i minute"
-      description="Starter, Growth i Pro paketi AI agenata s jasno uključenim minutama razgovora. Cijena se formira prema vašem volumenu poziva i integracijama — zatražite ponudu."
+      title="Cijene AI agenata i automatizacije | Automind AI"
+      description="Koliko košta AI agent? Usporedite Starter, Growth i Pro pakete s uključenim minutama. Cijena ovisi o pozivima, integracijama i opsegu automatizacije."
       schema={schema}
     >
       <PageHero
         eyebrow="Cijene"
-        title="Jasni paketi prema mjesečnoj potrošnji AI minuta."
+        title="Cijene AI agenata: odaberite paket prema potrošnji"
         subtitle="Odaberite paket prema volumenu poziva. Cijena se formira prema vašem volumenu poziva, integracijama i složenosti procesa — zatražite ponudu i predložit ćemo najbolji paket."
       />
 
