@@ -59,21 +59,21 @@ const AIRecepcionar = () => {
       provider: { "@type": "Organization", name: "Automind", url: "https://myautomind.com" },
       areaServed: { "@type": "Country", name: "Hrvatska" },
       availableLanguage: ["hr", "en"],
-      description: "AI recepcionar koji odgovara na pozive, poruke i web upite te zakazuje termine i šalje ponude 24/7.",
+      description: "AI telefonski recepcionar na hrvatskom za pozive, poruke, web upite i zakazivanje termina uz dogovorene integracije.",
     },
     faqSchema(faq),
   ];
   return (
     <PageShell
       path="/ai-recepcionar"
-      title="AI recepcionar — Automind | Odgovori, termini i ponude 24/7"
-      description="Automind AI recepcionar odgovara na pozive, poruke i web upite, zakazuje termine i šalje ponude. Hrvatski jezik, GDPR, integracija s kalendarom."
+      title="AI recepcionar na hrvatskom | Pozivi i termini 24/7"
+      description="AI telefonski recepcionar na hrvatskom odgovara na pozive i poruke, prikuplja upite i zakazuje termine uz povezivanje s vašim kalendarom."
       schema={schema}
     >
       <PageHero
         eyebrow="AI recepcionar"
-        title="Recepcionar koji ne spava, ne odlazi na pauzu i ne propušta poziv."
-        subtitle="Automind preuzima sve dolazne upite — telefon, web, WhatsApp, mail — i pretvara ih u termine i ponude bez vašeg uplitanja."
+        title="AI recepcionar za pozive i termine na hrvatskom"
+        subtitle="Glasovni AI agent pomaže obraditi dolazne pozive, web upite i poruke, predlaže termine i priprema ponude prema vašim pravilima."
       />
       <FeatureGrid items={features} />
 

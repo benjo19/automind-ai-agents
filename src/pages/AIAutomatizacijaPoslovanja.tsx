@@ -44,7 +44,7 @@ const AIAutomatizacijaPoslovanja = () => {
       url: "https://myautomind.com/ai-automatizacija-poslovanja",
       availableLanguage: ["hr", "en"],
       description:
-        "Automatizacija dolaznih upita, zakazivanja, ponuda, narudžbi i evidencije za male i srednje tvrtke u Hrvatskoj.",
+        "AI automatizacija poslovnih procesa, upita, CRM-a, zakazivanja, ponuda i nabave za male i srednje tvrtke u Hrvatskoj.",
     },
     faqSchema(faq),
   ];
@@ -52,14 +52,14 @@ const AIAutomatizacijaPoslovanja = () => {
   return (
     <PageShell
       path="/ai-automatizacija-poslovanja"
-      title="AI automatizacija poslovanja — Automind | Upiti, termini i ponude"
-      description="Automatizacija upita, zakazivanja, ponuda i evidencije za male i srednje tvrtke u Hrvatskoj. Nadogradnja na alate koje već koristite, na hrvatskom jeziku."
+      title="AI automatizacija poslovanja u Hrvatskoj | Automind AI"
+      description="AI automatizacija poslovnih procesa za tvrtke u Hrvatskoj: upiti, CRM, termini i ponude. Povezujemo postojeće alate i smanjujemo ručni unos."
       schema={schema}
     >
       <PageHero
         eyebrow="AI automatizacija poslovanja"
-        title="Manje ručnog rada između upita i naplaćenog posla."
-        subtitle="Automind povezuje korake koje danas radite ručno — od dolaznog upita do zakazanog termina, poslane ponude i uredne evidencije."
+        title="AI automatizacija poslovanja, manje ručnog rada"
+        subtitle="Automind povezuje poslovne procese koje danas radite ručno: od dolaznog upita do termina, ponude i uredne evidencije u CRM-u."
       />
 
       <section className="container px-4 max-w-3xl mx-auto pb-4">
@@ -76,7 +76,7 @@ const AIAutomatizacijaPoslovanja = () => {
       <section className="container px-4 max-w-3xl mx-auto py-8">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="p-6 rounded-2xl border border-foreground/10 bg-white/60">
-            <h2 className="text-lg font-semibold tracking-tight mb-3">Za koga je</h2>
+            <h2 className="text-lg font-semibold tracking-tight mb-3">Za koje je tvrtke automatizacija korisna?</h2>
             <ul className="text-sm text-muted-foreground leading-relaxed space-y-2 list-disc pl-5">
               <li>Tvrtke koje dnevno primaju upite na više kanala.</li>
               <li>Timovi gdje ista osoba prodaje, zakazuje i administrira.</li>
